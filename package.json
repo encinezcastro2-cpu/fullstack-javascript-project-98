@@ -6,21 +6,25 @@
   "bugs": {
     "url": "https://github.com/encinezcastro2-cpu/fullstack-javascript-project-98/issues"
   },
+  "license": "ISC",
+  "author": "",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/encinezcastro2-cpu/fullstack-javascript-project-98.git"
   },
-  "license": "ISC",
-  "author": "",
-  "type": "module",
-  "main": "index.js",
   "bin": {
     "brain-games": "bin/brain-games.js"
   },
+  "type": "module",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0"
   }
 }
