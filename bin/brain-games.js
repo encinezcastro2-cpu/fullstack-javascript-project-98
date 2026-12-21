@@ -1,2 +1,4 @@
 #!/usr/bin/env node
-console.log('¡Bienvenido a Brain Games!');
+import greet from '../src/cli.js';
+
+greet();

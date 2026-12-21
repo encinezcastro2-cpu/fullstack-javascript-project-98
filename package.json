@@ -14,10 +14,13 @@
   "author": "",
   "type": "module",
   "main": "index.js",
-  "bin":{
+  "bin": {
     "brain-games": "bin/brain-games.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
   }
 }
