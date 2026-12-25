@@ -24,7 +24,7 @@ cd fullstack-javascript-project-98
 
 <!-- Agregue ejemplos de ejecución y una grabación de asciinema: esto es lo que miran los empleadores -->
 
-[Ver grabación de brain-even](https://asciinema.org/connect/21b03f3e-253a-4514-98de-5b6ec3fdb60f)
+[Ver grabación de brain-even](https://asciinema.org/a/yjs17OsRipVWK2CA)
 [Ver grabación de brain-calc](https://asciinema.org/a/kvCIiukMXsIup9EV)
 ---
 
