@@ -13,6 +13,7 @@
     "url": "git+https://github.com/encinezcastro2-cpu/fullstack-javascript-project-98.git"
   },
   "bin": {
+    "brain-calc": "bin/brain-calc.js",
     "brain-even": "bin/brain-even.js",
     "brain-games": "bin/brain-games.js"
   },
