@@ -26,6 +26,7 @@ cd fullstack-javascript-project-98
 
 [Ver grabación de brain-even](https://asciinema.org/a/yjs17OsRipVWK2CA)
 [Ver grabación de brain-calc](https://asciinema.org/a/kvCIiukMXsIup9EV)
+[Ver grabación de brain-gcd](https://asciinema.org/a/ZzxA8Q2nOGU4eKhh)
 ---
 
 <details>
