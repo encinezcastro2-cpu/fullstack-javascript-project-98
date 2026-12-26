@@ -17,6 +17,7 @@
     "brain-even": "bin/brain-even.js",
     "brain-games": "bin/brain-games.js",
     "brain-gcd": "bin/brain-gcd.js",
+    "brain-prime": "bin/brain-progression.js",
     "brain-progression": "bin/brain-progression.js"
   },
   "type": "module",
